@@ -7,7 +7,7 @@ Give it an episode number. It writes a script, voices it in Nigerian English, bu
 prompts, assembles the scenes with FFmpeg, burns word-synced subtitles, and files the
 result into per-platform upload folders.
 
-Repo: `github.com/Egbo007/Ghost-vid-phase1` — flat folder, no packages, no `src/` layout.
+Repo: `github.com/benniklaus878-glitch/ghost-vid-phase1-oss` — flat folder, no packages, no `src/` layout.
 
 **Status: pre-production.** All six modules compile. Only two of them have ever been run,
 and only as single-scene smoke tests. See the module table below before you assume anything
