@@ -213,3 +213,9 @@ estimated. See `docs/DECISIONS.md` DEC-001.
 
 The current focus is making the existing pipeline honest about what it does and getting one
 real episode through it. See `docs/ROADMAP.md`.
+## Licence
+
+MIT — see [LICENSE](LICENSE). Built and maintained by Egbo Chiedozie
+Emmanuel (Ghost), Port Harcourt, Nigeria. Issues and pull requests welcome;
+every change is reviewed against the test suite and the episode checker
+(`check_episode.py`), which independently re-measures each pipeline stage.
